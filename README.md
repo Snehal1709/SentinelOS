@@ -1,18 +1,35 @@
-## 🎥 Project Demo
+🛡️ SentinelOS / AEGIS AI
+Industrial Predictive Safety Intelligence
 
-Watch the complete AEGIS AI / SentinelOS demonstration:
+Short project description
 
-▶️ [Watch the SentinelOS Demo on Loom](https://www.loom.com/share/a6f3ea12fcdb43659f8110e2bc81d487)
 
-The demo showcases:
-- Real-time industrial sensor monitoring
-- Predictive risk intelligence
-- LOW → MEDIUM → HIGH → CRITICAL risk progression
-- Causal risk analysis
-- Multi-agent safety intelligence
-- Preventive intervention recommendations
-- Historical safety analytics
+🚨 Problem Statement
 
+💡 Our Solution
+
+✨ Key Features
+
+🧠 How AEGIS AI Works
+
+🏗️ System Architecture
+
+🤖 Multi-Agent System
+
+📊 Screenshots
+
+🛠️ Tech Stack
+
+🚀 Installation & Running Locally
+
+📡 API / WebSocket Architecture
+
+⚠️ Simulation Disclaimer
+
+🔮 Future Improvements
+
+👨‍💻 Author
+Garikipati Sai Snehal
 - ## 🎥 Demo Video
 
 [![Watch AEGIS AI Demo](images/dashboard.png)](https://www.loom.com/share/a6f3ea12fcdb43659f8110e2bc81d487)
